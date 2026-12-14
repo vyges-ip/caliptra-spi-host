@@ -3,7 +3,7 @@ upstream:
   type: "monorepo"
   source: https://github.com/chipsalliance/caliptra-rtl
   path: src/spi_host
-  commit: 39751d4d724f86aab9af0b4862348659121c920d
+  commit: 04bffaa8f18bfcf5498b0a316bb9e8c6a5752a1d
   extracted_at: "2026-03-27T20:52:56Z"
 import:
   rtl:
